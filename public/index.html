@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#09090a">
+  <title>KIO AI Workspace — Dashboard</title>
+  <!-- Đường dẫn CSS tương đối chuẩn xác cho GitHub Pages -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- SIDEBAR (CỘT TRÁI NGOÀI CÙNG) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <div class="brand">
+        <div class="brand-mark">K</div>
+        <b>DESIGN.AI</b>
+      </div>
+      <button class="hamburger icon-button" id="menuBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="workspace-switch">
+      <div class="workspace-avatar">K</div>
+      <div class="workspace-copy">
+        <strong>KIO Workspace</strong>
+        <span>Free Plan</span>
+      </div>
+      <div class="status-dot"></div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-label">MAIN</div>
+      <button class="nav-item active">
+        <span class="nav-icon">⌂</span>
+        <b>Dashboard</b>
+      </button>
+      <button class="nav-item">
+        <span class="nav-icon">✦</span>
+        <b>AI Co-Pilot</b>
+      </button>
+      <button class="nav-item">
+        <span class="nav-icon">▦</span>
+        <b>Projects</b>
+      </button>
+
+      <div class="nav-label">DEVELOPER</div>
+      <button class="nav-item">
+        <span class="nav-icon">⌁</span>
+        <b>API Endpoints</b>
+      </button>
+      <button class="nav-item">
+        <span class="nav-icon">♢</span>
+        <b>API Keys</b>
+      </button>
+      <button class="nav-item">
+        <span class="nav-icon">◇</span>
+        <b>Models</b>
+      </button>
+
+      <div class="nav-label">RESOURCES</div>
+      <button class="nav-item">
+        <span class="nav-icon"></span>
+        <b>Documentation</b>
+      </button>
+      <button class="nav-item">
+        <span class="nav-icon">⚙</span>
+        <b>Settings</b>
+      </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="user-card">
+        <div class="user-avatar">U</div>
+        <div>
+          <strong>KIO Developer</strong>
+          <span>Online</span>
+        </div>
+        <div class="online"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- VÙNG GIAO DIỆN CHÍNH BÊN PHẢI SIDEBAR -->
+  <div class="main">
+    <!-- THANH TOPBAR TRÊN CÙNG -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="breadcrumbs">
+          <b>WORKSPACE</b> / <strong>DASHBOARD</strong>
+        </div>
+      </div>
+      
+      <div class="topbar-right">
+        <div class="search">
+          <span>⌕</span>
+          <input type="text" placeholder="Search workspace...">
+          <kbd>Ctrl K</kbd>
+        </div>
+        <button class="top-button">Upgrade Plan</button>
+        <button class="deploy-button">Deploy Project</button>
+        <div class="top-avatar">K</div>
+      </div>
+    </header>
+
+    <!-- KHU VỰC NỘI DUNG CHÍNH (THIẾT KẾ 3 CỘT KHỚP CSS CỦA BẠN) -->
+    <main class="content">
+      <div class="page">
+        <div class="page-head">
+          <div>
+            <h1>Workspace Console</h1>
+            <p>Xây dựng, thử nghiệm và quản lý các sản phẩm AI từ một không gian làm việc duy nhất.</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn primary">Tạo Điểm Cuối API</button>
+          </div>
+        </div>
+
+        <!-- DASHBOARD SHELL 3 CỘT THEO CSS -->
+        <div class="dashboard-shell">
+          <!-- Cột 1: File Panel -->
+          <div class="file-panel">
+            <div class="panel-title">
+              <span>TẬP TIN (FILE TREE)</span>
+            </div>
+            <div class="file-tree">
+              <div class="tree-folder">▾ public</div>
+              <div class="tree-file active">index.html</div>
+              <div class="tree-file">styles.css</div>
+              <div class="tree-file">app.js</div>
+              <div class="tree-folder">▾ models</div>
+              <div class="tree-file">config.json</div>
+            </div>
+          </div>
+
+          <!-- Cột 2: Preview Panel -->
+          <div class="preview-panel">
+            <div class="panel-title">
+              <span>XEM TRƯỚC HỆ THỐNG</span>
+            </div>
+            <div class="preview-area">
+              <div class="robot">🤖</div>
+              <div class="preview-hint">
+                <b>KIO AI HOẠT ĐỘNG</b>
+                <span>Hệ thống AI đã sẵn sàng hoạt động liên tục 99.98%</span>
+              </div>
+              <div class="preview-actions">
+                <button class="mini-action">Kiểm Tra Trạng Thái</button>
+                <button class="mini-action">Xem Nhật Ký Lỗi</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột 3: Copilot Panel -->
+          <div class="copilot-panel">
+            <div class="panel-title">
+              <span>KIO COPILOT CHAT</span>
+            </div>
+            <div class="hero">
+              <div class="hero-badge">PHI CÔNG PHỤ AI</div>
+              <h1>Hãy hỏi KIO bất cứ điều gì về dự án của bạn</h1>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Đường dẫn file JavaScript tương đối cuối trang -->
+<script src="app.js"></script>
+</body>
+  </html>
+        
